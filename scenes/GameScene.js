@@ -306,3 +306,4 @@ export default class GameScene extends Phaser.Scene {
 }
 
 export { GameScene };
+ 
